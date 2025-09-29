@@ -1,3 +1,5 @@
 Project Plan:
 - Phase 1: Requirements
 - Phase 2: Development
+- Phase 3: User Testing
+- Phase 4: Launch

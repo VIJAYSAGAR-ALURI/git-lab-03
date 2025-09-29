@@ -1,0 +1,3 @@
+A merge conflict occurred in project.txt between feature-1 and feature-2.
+Both branches tried to add a different 'Phase 3'.
+I resolved it by keeping both features, adding 'User Testing' as Phase 3 and 'Launch' as Phase 4.
